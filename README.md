@@ -1,5 +1,6 @@
 # MP-1
 input:
+
 <img width="650" height="450" alt="image" src="https://github.com/user-attachments/assets/156a29c7-5243-431e-887e-0c8c4d6adea5" />
 
 ouput:
